@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ptvisiontunemedcorp.valdris",
+      "sha256_cert_fingerprints": [
+        "F4:71:EE:FC:62:F7:11:4E:3D:C0:8E:85:C6:47:EB:DB:D3:A3:F2:0B:98:3B:E6:43:D3:CF:8F:A3:20:6D:48:52"
+      ]
+    }
+  }
+]
